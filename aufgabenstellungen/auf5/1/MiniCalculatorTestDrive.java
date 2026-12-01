@@ -16,6 +16,19 @@ public class MiniCalculatorTestDrive {
 		System.out.println("Test: subtract two negative numbers (-5 - -2):");
 		test(-3, calculator.subtract(-5, -2));
 		
+		System.out.println("Test: multiply two postive numbers (4 * 5):");
+		test(20, calculator.mult(4, 5));	
+		
+		System.out.println("Test: multiply two negative numbers (-4 * -5):");
+		test(20, calculator.mult(-4, -5));
+		
+		System.out.println("Test: divide two postive numbers (10 / 2):");
+		test(5, calculator.div(10, 2));
+		
+		System.out.println("Test: divide two negative numbers (-10 / -2):");
+		test(5, calculator.div(-10, -2));		
+		
+		
 	}
 	
 	public static void test(double expected, double actual) {
