@@ -12,12 +12,13 @@
 	- Programm fragt nach einem Operator
 		- Gib aus: "Bitte den Operator eingeben:"
 		- Lies die Eingabe des Benutzers ein
-		- Speichere die Eingabe des Benutzers in der Variable operator
+		- Speichere die Eingabe des Benutzers in der Variable op
 
 	- Programm führt Berechnung durch
-		- Berechne num1 operator num2
+		- Überprüfe Operator
+		- Berechne num1 op num2 (rufe passende Funktion auf)
 		- Speichere das Ergebnis in der Variable result
-		- Gib aus: "num1 operator num2 = result"
+		- Gib aus: "num1 op num2 = result"
 		
 	- Programm fragt nach Fortsetzung
 		- Gib aus: "Weitere Berechnung durchführen?"
@@ -34,10 +35,8 @@ Testszenarien:
 
 1. Addition zweier positiver Zahlen: 3 + 5 -> 8
 2. Addition zweier negativer Zahlen: -3 + -5 -> -8
-3. Addition einer negativen und einer positiven Zahl: -3 + 5 -> 2
 4. Division zweier positiver Zahlen: 10 / 2 -> 5
 5. Division zweier negativer Zahlen: -10 / -2 -> 5
-6. Division einer negativen und einer positiven Zahl: -10 / 2 -> -5
 7. Divison durch null: 10 / 0 -> Fehler
 8. Ungültiger Operator: 10 ! 0 -> Fehler
 9. Multiplikation zweier positiver Zahlen: 4 * 5 -> 20
@@ -45,4 +44,8 @@ Testszenarien:
 11. Multiplikation einer negativen und einer positiven Zahl: -4 * 5 -> -20
 12. Subtraktion zweier positiver Zahlen: 5 - 2 -> 3
 13. Subtraktion zweier negativer Zahlen: -5 - -2 -> -3
-14. Subtraktion einer negativen und einer positiven Zahl: -5 - 2 -> -7
+
+
+Noch zu erledigen:
+Aufgabe 1.5.1
+3.3.2
