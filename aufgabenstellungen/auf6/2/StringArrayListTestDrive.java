@@ -1,4 +1,3 @@
-import java.util.ArrayList;
  public class StringArrayListTestDrive {
 	public static void main(String[] args) {
 		StringArrayList wrapper = new StringArrayList();
@@ -20,8 +19,20 @@ import java.util.ArrayList;
 		
 		for (int i = 0; i < wrapper.size(); i++) {
 			System.out.print(wrapper.get(i));
-		}
-			
+		} System.out.println("");
+
+		// Zwei Abläufe besonders überprüfen
+		StringArrayList besonders = new StringArrayList();
+		System.out.println(besonders.size());
+		besonders.set(0, "A");
+		System.out.println("Der Array hat die Größe " + besonders.size());
+		
+		besonders.add("A");
+		besonders.add("B");
+		besonders.add("C");
+		besonders.remove(1);
+		System.out.print(besonders.add("D"));
+		
 	}
 	
 	private static void test(String expected, String actual) {

@@ -17,7 +17,11 @@ public class StringArrayList {
 	
 	void set(int index, String value) {
 		if (index >= 0 && index <= myArrayList.size()) {
-			// Check if index has value
+			// Check if arraylist is empty
+			if (myArrayList.isEmpty() == true) {
+				System.out.println("This Array is emtpy");
+				return;
+			}
 			if (myArrayList.get(index) instanceof String && value != null) {
 				myArrayList.set(index, value);
 			}
