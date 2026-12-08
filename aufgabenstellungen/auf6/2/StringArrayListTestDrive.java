@@ -31,7 +31,8 @@
 		besonders.add("B");
 		besonders.add("C");
 		besonders.remove(1);
-		System.out.print(besonders.add("D"));
+		System.out.println(besonders.add("D"));
+		test("D", besonders.get(2));
 		
 	}
 	
