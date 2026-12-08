@@ -22,7 +22,7 @@ public class StringArrayList {
 				System.out.println("This Array is emtpy");
 				return;
 			}
-			if (myArrayList.get(index) instanceof String && value != null) {
+			if (value != null) {
 				myArrayList.set(index, value);
 			}
 		}
