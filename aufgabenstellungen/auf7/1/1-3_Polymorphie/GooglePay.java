@@ -1,5 +1,5 @@
 public class GooglePay extends PaymentMethod {
-    public void payWithGooglePay(double amount) {
+    @Override public void processPayment(double amount) {
         System.out.println( getHolder() + " paid " + amount + " EUR using GooglePay");
     }
 }

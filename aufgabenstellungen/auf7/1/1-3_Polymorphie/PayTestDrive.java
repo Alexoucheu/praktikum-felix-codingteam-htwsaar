@@ -7,12 +7,15 @@ public class PayTestDrive {
 
 
 	   System.out.println(payPal.getHolder());
-	   payPal.payWithPayPal(100.0);
+	   payPal.processPayment(100.0);
 
 	   System.out.println(creditCard.getHolder());
-	   creditCard.payWithCreditCard(100.0);
+	   creditCard.processPayment(100.0);
+	   
+	   System.out.println(virtualCreditCard.getHolder());
+	   virtualCreditCard.processPayment(100.0);
 
 	   System.out.println(googlePay.getHolder());
-	   googlePay.payWithGooglePay(100.0);
+	   googlePay.processPayment(100.0);
     }
 }

@@ -4,4 +4,8 @@ public class PaymentMethod {
     public String getHolder() {
         return holder;
     }
+	
+	public void processPayment(double amount) {
+		System.out.println(getHolder() + " paid " + amount + " EUR.");
+	}
 }
