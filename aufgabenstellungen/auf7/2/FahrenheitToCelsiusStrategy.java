@@ -1,5 +1,6 @@
 class FahrenheitToCelsiusStrategy extends ConversionStrategy {
-    @Override public double convert(double value) {
+    @Override 
+	public double convert(double value) {
 		return ((value-32) / 1.8);
     }
 }
